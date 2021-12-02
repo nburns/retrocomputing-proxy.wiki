@@ -1,0 +1,1 @@
+/Users/nick/retrocomputing-proxy/docs/proxy-setup.png
